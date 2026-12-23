@@ -1,0 +1,43 @@
+# Local Python and notebook state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+deepfake-env/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Dataset inputs, uploads and generated manifests
+/data/
+/Dataset/
+/uploads/
+
+# Model weights and training runs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+/B3-checkpoint/*
+!/B3-checkpoint/best_efficientnet_b3.pth
+/VGG16-checkpoint/*
+!/VGG16-checkpoint/deepfake_cnn.pt
+/EfficientB3_result_graph/
+/vgg16_result_output/
+/notebooks/output/
+/outputs/*
+!/outputs/checkpoints/
+/outputs/checkpoints/*
+!/outputs/checkpoints/mvitv2_phase2_best.pt
+!/outputs/calibration/
+/outputs/calibration/*
+!/outputs/calibration/temperature.json
+
+# Local rich-text export
+/readme.rtf
